@@ -1,22 +1,27 @@
-**Get started**
+**Perilune**
 
 - [Home](Home)
 - [Installation](Installation)
-- [Upgrade and rollback](Upgrading)
+- [Upgrading](Upgrading)
 - [Installation settings](Installation-settings)
-- [Deployment and backups](Deployment)
-
-**Use Perilune**
-
+- [Deployment](Deployment)
+- [Overview](Overview)
 - [Jobs and slicers](Jobs-and-slicers)
 - [Cameras](Cameras)
 - [Camera compatibility](Camera-compatibility)
+- [Bed mesh](Bed-mesh)
+- [Calibration](Calibration)
+- [PID calibration](PID-calibration)
+- [Filament changes](Filament-changes)
+- [Configuration](Configuration)
+- [Configuration editor](Configuration-editor)
+- [Console](Console)
+- [Accounts](Accounts)
+- [Accounts and email](Accounts-and-email)
+- [Notifications](Notifications)
+- [Preferences](Preferences)
 - [Live controls](Live-controls)
 - [Action receipts](Action-receipts)
-- [Configuration](Configuration)
-- [Calibration](Calibration)
-- [Console](Console)
-- [Preferences](Preferences)
-- [Accounts and email](Accounts-and-email)
-
-[Development](Development)
+- [Recovery](Recovery)
+- [Alpha acceptance](Alpha-acceptance)
+- [Development](Development)

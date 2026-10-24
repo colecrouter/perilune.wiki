@@ -26,6 +26,6 @@ back up data and secrets, fetch the intended tag, run `pnpm install --frozen-loc
 and build before restarting. A custom deployment should preserve its existing
 paths, private environment and rollback procedure.
 
-[Contribution guidelines](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.1/CONTRIBUTING.md) describe validation, independent
-review, docs, privacy and attended printer testing. [Architecture](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.1/docs/architecture.md)
+[Contribution guidelines](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.2/CONTRIBUTING.md) describe validation, independent
+review, docs, privacy and attended printer testing. [Architecture](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.2/docs/architecture.md)
 records implemented behavior and outstanding milestones.

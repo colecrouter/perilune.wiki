@@ -3,7 +3,7 @@
 Available since **0.1.0-alpha.1**. Edit the install bundle’s private `.env`, then
 recreate the affected services at an idle time. Node/source processes read
 exported environment variables instead. The complete editable defaults ship in
-[`.env.example`](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.1/.env.example).
+[`.env.example`](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.2/.env.example).
 
 | Setting                                          | Purpose                                                                                                                           |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- |

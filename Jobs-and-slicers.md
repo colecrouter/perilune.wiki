@@ -1,5 +1,9 @@
 # Jobs
 
+Available since **0.1.0-alpha.1**. This guide describes **0.1.0-alpha.2**.
+
+![Jobs workspace with synthetic data](https://raw.githubusercontent.com/colecrouter/perilune/v0.1.0-alpha.2/docs/images/jobs.png)
+
 Open **Jobs** to upload and inspect a sliced text `.gcode` file. Uploading through Jobs never
 starts a print. Choose a file, review its reported material and estimates, then
 use the explicit start action once the printer or simulator is ready. Missing metadata
@@ -73,4 +77,4 @@ unavailable/large files and older stored metadata do not receive a fabricated ze
 Comments and commands embedded in response strings are not counted. Printer macros
 can introduce other pauses and determine what each command actually does. This is
 an intervention preview, not a safety or compatibility validator. See the in-app
-Help page and [daily-use acceptance](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.1/docs/daily-use.md).
+Help page and [daily-use acceptance](https://github.com/colecrouter/perilune/blob/v0.1.0-alpha.2/docs/daily-use.md).
